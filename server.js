@@ -90,7 +90,9 @@ const swaggerDocument = {
 
 app.use('/api-docs', swaggerUi.serve, swaggerUi.setup(swaggerDocument));
 
-// ----- START -----
-app.listen(3000, () => {
-    console.log("Serveur lancé sur http://localhost:3000");
+// ----- PORT (IMPORTANT POUR RENDER) -----
+const PORT = process.env.PORT || 3000;
+
+app.listen(PORT, () => {
+    console.log("Serveur lancé");
 });
